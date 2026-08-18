@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TastyTrail - Fresh, delicious food delivered straight to your doorstep in minutes. Explore our diverse menu of gourmet burgers, artisan pizzas, creamy pastas, and heavenly desserts.">
+  <meta name="keywords" content="food delivery, restaurant, online food ordering, burgers, pizza, pasta, desserts, fast delivery, TastyTrail">
+  <title>TastyTrail | Delicious Food, Delivered Fresh</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement-bar">
+    <div class="container announcement-content">
+      <div class="announcement-left">
+        <span><i class="fa-solid fa-fire-flame-curved"></i> Special Promo: Use code <strong>TASTY30</strong> for 30% OFF your first order!</span>
+      </div>
+      <div class="announcement-right">
+        <span><i class="fa-solid fa-clock"></i> Express Delivery: 25-35 mins</span>
+        <span><i class="fa-solid fa-phone"></i> 0347-7568876</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+        <span class="logo-text">Tasty<span>Trail</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="navbar" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#popular" class="nav-link">Popular</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#upload-dish" class="nav-link nav-upload-link"><i class="fa-solid fa-cloud-arrow-up"></i> Upload Food</a></li>
+          <li><a href="#offers" class="nav-link">Offers</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action Controls -->
+      <div class="header-actions">
+        <!-- Search Trigger -->
+        <button class="action-btn search-btn" id="search-toggle-btn" title="Search food items" aria-label="Open Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- Favorites Trigger -->
+        <button class="action-btn wishlist-btn" id="wishlist-toggle-btn" title="Your Favorites" aria-label="View Favorites">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="fav-count">0</span>
+        </button>
+
+        <!-- Cart Trigger -->
+        <button class="action-btn cart-btn" id="cart-toggle-btn" title="Shopping Cart" aria-label="View Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cart-count">0</span>
+        </button>
+
+        <!-- Login / User Button -->
+        <button class="btn btn-outline btn-sm login-btn" id="login-modal-btn">
+          <i class="fa-solid fa-user"></i>
+          <span>Login</span>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick Search Dropdown Bar -->
+    <div class="search-bar-dropdown" id="search-bar-dropdown">
+      <div class="container search-dropdown-container">
+        <div class="search-input-wrapper">
+          <i class="fa-solid fa-magnifying-glass search-input-icon"></i>
+          <input type="text" id="quick-search-input" placeholder="Search delicious burgers, pizza, pasta, desserts..." autocomplete="off">
+          <button class="search-clear-btn" id="search-clear-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="search-live-results" id="search-live-results">
+          <!-- Populated via JavaScript -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge animate-fade-in">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>#1 Food Delivery in Town</span>
+          </div>
+
+          <h1 class="hero-title animate-slide-up">
+            Delicious Food, Delivered <span class="gradient-text">Fresh & Hot</span>
+          </h1>
+
+          <p class="hero-subtitle animate-slide-up delay-1">
+            Craving something special? Explore hundreds of artisan dishes prepared with premium ingredients by master chefs, delivered to your doorstep in under 30 minutes.
+          </p>
+
+          <div class="hero-cta-group animate-slide-up delay-2">
+            <a href="#menu" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-utensils"></i> Order Now
+            </a>
+            <a href="#popular" class="btn btn-secondary btn-lg">
+              <i class="fa-solid fa-fire"></i> Popular Dishes
+            </a>
+          </div>
+
+          <div class="hero-stats animate-slide-up delay-3">
+            <div class="stat-item">
+              <span class="stat-number">500+</span>
+              <span class="stat-label">Daily Orders</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">4.9 ★</span>
+              <span class="stat-label">Customer Rating</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">25 min</span>
+              <span class="stat-label">Fast Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-scale-in">
+          <div class="hero-image-wrapper">
+            <div class="hero-circle-glow"></div>
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Gourmet Foodie Burger" class="hero-main-img">
+            
+            <!-- Floating Feature Badges -->
+            <div class="floating-card float-card-1">
+              <div class="float-icon fire-icon"><i class="fa-solid fa-fire"></i></div>
+              <div class="float-text">
+                <strong>Crispy Bacon Burger</strong>
+                <span>Top Seller Today 🔥</span>
+              </div>
+            </div>
+
+            <div class="floating-card float-card-2">
+              <div class="float-icon star-icon"><i class="fa-solid fa-star"></i></div>
+              <div class="float-text">
+                <strong>4.9 Star Quality</strong>
+                <span>Over 12,000+ Reviews</span>
+              </div>
+            </div>
+
+            <div class="floating-card float-card-3">
+              <div class="float-icon clock-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <div class="float-text">
+                <strong>Super Fast Delivery</strong>
+                <span>Guaranteed Fresh & Hot</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights Features Banner -->
+    <section class="features-bar-section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <div class="feature-info">
+              <h4>Free & Fast Delivery</h4>
+              <p>On orders above $35</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+            <div class="feature-info">
+              <h4>100% Fresh Ingredients</h4>
+              <p>Sourced from local farms</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="feature-info">
+              <h4>Safe & Hygienic</h4>
+              <p>Certified kitchen standards</p>
+            </div>
+          </div>
+          <div class="feature-box">
+            <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+            <div class="feature-info">
+              <h4>24/7 Live Support</h4>
+              <p>Instant help on orders</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Food Categories Section -->
+    <section class="section categories-section" id="categories">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">Taste The Best</span>
+          <h2 class="section-title">Explore Food Categories</h2>
+          <p class="section-subtitle">Pick from our mouth-watering variety of handcrafted specialties</p>
+        </div>
+
+        <div class="categories-grid" id="categories-grid">
+          <!-- Populated Dynamically via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Special Promotional Banner (First Order Discount) -->
+    <section class="section offers-section" id="offers">
+      <div class="container">
+        <div class="offer-banner-card">
+          <div class="offer-decor-badge">SPECIAL DISCOUNT</div>
+          <div class="offer-content">
+            <span class="offer-sub">Limited Time Opportunity</span>
+            <h2 class="offer-title">Get <span class="highlight">30% OFF</span> Your First Order</h2>
+            <p class="offer-desc">
+              Experience the pinnacle of flavor! Use our exclusive promo coupon on your first checkout and enjoy chef-crafted delicacies delivered at unbeatable prices.
+            </p>
+            <div class="promo-code-container">
+              <div class="promo-code-box">
+                <span class="code-label">PROMO CODE:</span>
+                <span class="code-value" id="promo-code-text">TASTY30</span>
+              </div>
+              <button class="btn btn-copy" id="copy-promo-btn" title="Copy Promo Code">
+                <i class="fa-regular fa-copy"></i> <span id="copy-text">Copy Code</span>
+              </button>
+            </div>
+            <div class="offer-buttons">
+              <a href="#menu" class="btn btn-primary btn-lg"><i class="fa-solid fa-cart-shopping"></i> Claim Discount Now</a>
+            </div>
+          </div>
+          <div class="offer-image-box">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80" alt="Delicious Cheesy Pizza Promo" class="offer-img">
+            <div class="offer-floating-tag">
+              <span>Save</span>
+              <strong>30%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Popular Foods Section -->
+    <section class="section popular-section" id="popular">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <span class="section-badge">Customer Favorites</span>
+            <h2 class="section-title">Most Popular Dishes</h2>
+            <p class="section-subtitle">Top-rated items loved by over 50,000+ satisfied food lovers</p>
+          </div>
+          <a href="#menu" class="btn btn-outline view-all-btn">
+            View Complete Menu <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="food-grid" id="popular-food-grid">
+          <!-- Populated Dynamically via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Complete Menu Section with Live Filtering -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">Our Full Menu</span>
+          <h2 class="section-title">Discover Our Culinary Delights</h2>
+          <p class="section-subtitle">Filter by your favorite craving or search dishes instantly</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="menu-filters-wrapper">
+          <div class="menu-filter-buttons" id="menu-filter-buttons">
+            <button class="filter-btn active" data-category="all">
+              <i class="fa-solid fa-border-all"></i> All Foods
+            </button>
+            <button class="filter-btn" data-category="burgers">
+              <i class="fa-solid fa-burger"></i> Burgers
+            </button>
+            <button class="filter-btn" data-category="pizza">
+              <i class="fa-solid fa-pizza-slice"></i> Pizza
+            </button>
+            <button class="filter-btn" data-category="pasta">
+              <i class="fa-solid fa-bowl-food"></i> Pasta
+            </button>
+            <button class="filter-btn" data-category="chicken">
+              <i class="fa-solid fa-drumstick-bite"></i> Chicken
+            </button>
+            <button class="filter-btn" data-category="sandwiches">
+              <i class="fa-solid fa-bread-slice"></i> Sandwiches
+            </button>
+            <button class="filter-btn" data-category="desserts">
+              <i class="fa-solid fa-cake-candles"></i> Desserts
+            </button>
+            <button class="filter-btn" data-category="drinks">
+              <i class="fa-solid fa-glass-water"></i> Drinks
+            </button>
+            <button class="filter-btn" data-category="healthy">
+              <i class="fa-solid fa-carrot"></i> Healthy
+            </button>
+          </div>
+        </div>
+
+        <!-- In-Menu Live Search & Sort Bar -->
+        <div class="menu-controls-bar">
+          <div class="menu-search-input">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="menu-search-box" placeholder="Filter dishes by name or ingredients...">
+          </div>
+          <div class="menu-sort-box">
+            <label for="menu-sort-select"><i class="fa-solid fa-arrow-down-short-wide"></i> Sort By:</label>
+            <select id="menu-sort-select">
+              <option value="featured">Featured / Best Match</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Food Cards Grid -->
+        <div class="food-grid" id="full-menu-grid">
+          <!-- Populated Dynamically via JavaScript -->
+        </div>
+
+        <div class="no-results-message" id="no-menu-results" style="display: none;">
+          <i class="fa-solid fa-utensils-slash"></i>
+          <h3>No matching dishes found</h3>
+          <p>Try searching for a different keyword or choose another category filter.</p>
+          <button class="btn btn-primary" id="reset-filter-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Food Upload & Chef Studio Section (Upload from Computer or Mobile) -->
+    <section class="section upload-section" id="upload-dish">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-cloud-arrow-up"></i> Upload Studio</span>
+          <h2 class="section-title">Upload & Publish Your Own Dish</h2>
+          <p class="section-subtitle">
+            Upload food photos directly from your phone gallery, camera, or computer, customize details, and publish instantly to our live menu!
+          </p>
+        </div>
+
+        <div class="upload-studio-container">
+          <!-- Studio Tabs -->
+          <div class="upload-studio-tabs">
+            <button class="studio-tab-btn active" id="tab-btn-add-food">
+              <i class="fa-solid fa-plus-circle"></i> Add New Dish
+            </button>
+            <button class="studio-tab-btn" id="tab-btn-my-foods">
+              <i class="fa-solid fa-boxes-stacked"></i> My Uploaded Dishes 
+              <span class="studio-tab-count" id="my-foods-count-badge">0</span>
+            </button>
+          </div>
+
+          <!-- Studio Tab Content: Add Food Form -->
+          <div class="studio-tab-pane active" id="studio-pane-add">
+            <div class="upload-studio-grid">
+              <!-- Left Form Column -->
+              <div class="upload-form-card">
+                <form id="food-upload-form" novalidate>
+                  
+                  <!-- File & Image Upload Area -->
+                  <div class="upload-field-group">
+                    <label class="upload-field-label">
+                      <i class="fa-solid fa-image"></i> Dish Photo <span class="required">*</span>
+                    </label>
+
+                    <!-- Interactive Drag & Drop Box -->
+                    <div class="food-dropzone" id="food-dropzone">
+                      <input type="file" id="food-file-input" accept="image/*" class="file-input-hidden" aria-label="Upload food photo">
+                      
+                      <div class="dropzone-idle" id="dropzone-idle">
+                        <div class="dropzone-icon">
+                          <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </div>
+                        <div class="dropzone-text">
+                          <strong>Choose a photo</strong> or drag & drop here
+                        </div>
+                        <span class="dropzone-hint">Supports JPG, PNG, WEBP from Computer & Mobile Camera</span>
+                        <div class="dropzone-buttons">
+                          <button type="button" class="btn btn-secondary btn-sm" id="btn-browse-file">
+                            <i class="fa-solid fa-folder-open"></i> Browse File
+                          </button>
+                          <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-url-mode">
+                            <i class="fa-solid fa-link"></i> Use URL Instead
+                          </button>
+                        </div>
+                      </div>
+
+                      <!-- Image Preview in Dropzone when loaded -->
+                      <div class="dropzone-preview" id="dropzone-preview" style="display: none;">
+                        <img src="" alt="Uploaded food preview" id="preview-img-thumbnail">
+                        <div class="preview-overlay">
+                          <button type="button" class="btn btn-sm btn-primary" id="btn-change-image">
+                            <i class="fa-solid fa-arrows-rotate"></i> Change
+                          </button>
+                          <button type="button" class="btn btn-sm btn-outline btn-danger-custom" id="btn-remove-image">
+                            <i class="fa-solid fa-trash-can"></i> Remove
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- URL Input Alternative (Hidden by default) -->
+                    <div class="url-input-wrapper" id="url-input-box" style="display: none;">
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-link"></i>
+                        <input type="url" id="food-url-input" placeholder="Paste image URL (e.g. https://images.unsplash.com/...)">
+                      </div>
+                      <small class="text-muted">Enter a direct image web link.</small>
+                    </div>
+                    <small class="error-msg" id="err-food-image"></small>
+                  </div>
+
+                  <!-- Basic Information Form Fields -->
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="upload-food-name">Dish Name <span class="required">*</span></label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                        <input type="text" id="upload-food-name" placeholder="e.g. Gourmet Truffle Burger" required maxlength="60">
+                      </div>
+                      <small class="error-msg" id="err-food-name"></small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="upload-food-category">Category <span class="required">*</span></label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-list-check"></i>
+                        <select id="upload-food-category" required>
+                          <option value="burgers">Burgers</option>
+                          <option value="pizza">Pizza</option>
+                          <option value="pasta">Pasta</option>
+                          <option value="chicken">Fried Chicken</option>
+                          <option value="sandwiches">Sandwiches</option>
+                          <option value="desserts">Desserts</option>
+                          <option value="drinks">Drinks</option>
+                          <option value="healthy">Healthy Food</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="upload-food-price">Price ($ USD) <span class="required">*</span></label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-dollar-sign"></i>
+                        <input type="number" id="upload-food-price" placeholder="12.99" min="0.50" max="999" step="0.01" required>
+                      </div>
+                      <small class="error-msg" id="err-food-price"></small>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="upload-food-tag">Highlight Tag / Badge</label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-tag"></i>
+                        <select id="upload-food-tag">
+                          <option value="Chef Special">Chef Special ⭐</option>
+                          <option value="Homemade">Homemade 🍳</option>
+                          <option value="Trending">Trending 🔥</option>
+                          <option value="Spicy">Hot & Spicy 🌶️</option>
+                          <option value="Bestseller">Bestseller 🏆</option>
+                          <option value="New">New Arrival ✨</option>
+                        </select>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label for="upload-food-prep">Prep Time</label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-clock"></i>
+                        <input type="text" id="upload-food-prep" placeholder="20-25 min" value="20-25 min">
+                      </div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="upload-food-cal">Calories</label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-fire"></i>
+                        <input type="text" id="upload-food-cal" placeholder="520 kcal" value="520 kcal">
+                      </div>
+                    </div>
+
+                    <div class="form-group">
+                      <label for="upload-food-servings">Servings</label>
+                      <div class="input-with-icon">
+                        <i class="fa-solid fa-user-group"></i>
+                        <input type="text" id="upload-food-servings" placeholder="1-2 Persons" value="1 Person">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="upload-food-ingredients">Key Ingredients (comma separated)</label>
+                    <div class="input-with-icon">
+                      <i class="fa-solid fa-leaf"></i>
+                      <input type="text" id="upload-food-ingredients" placeholder="e.g. Fresh Chicken, Garlic Mayo, Lettuce, Cheddar Cheese">
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="upload-food-desc">Dish Description <span class="required">*</span></label>
+                    <div class="input-with-icon textarea-icon">
+                      <i class="fa-solid fa-pen-to-square"></i>
+                      <textarea id="upload-food-desc" rows="3" placeholder="Describe the mouthwatering taste, aroma, and freshness of this dish..." required></textarea>
+                    </div>
+                    <small class="error-msg" id="err-food-desc"></small>
+                  </div>
+
+                  <!-- Form Action Buttons -->
+                  <div class="upload-actions-row">
+                    <button type="button" class="btn btn-outline" id="btn-reset-upload-form">
+                      <i class="fa-solid fa-rotate-left"></i> Reset
+                    </button>
+                    <button type="submit" class="btn btn-primary btn-lg" id="btn-publish-dish">
+                      <i class="fa-solid fa-cloud-arrow-up"></i> Publish Dish to Menu
+                    </button>
+                  </div>
+                </form>
+              </div>
+
+              <!-- Right Live Card Preview Column -->
+              <div class="upload-preview-card">
+                <div class="preview-header">
+                  <div class="preview-header-left">
+                    <i class="fa-solid fa-eye"></i>
+                    <h4>Live Card Preview</h4>
+                  </div>
+                  <span class="live-badge"><span class="pulse-dot"></span> Live Sync</span>
+                </div>
+                <p class="preview-hint">This is exactly how your dish will appear on the live menu & cart!</p>
+
+                <!-- Live Food Card Mirror -->
+                <div class="food-card preview-food-card" id="live-preview-card">
+                  <div class="food-card-media">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Preview Dish" class="food-card-img" id="card-preview-img">
+                    <span class="food-card-tag chef-special" id="card-preview-tag">Chef Special</span>
+                    <button class="fav-toggle-btn" aria-label="Favorite food">
+                      <i class="fa-regular fa-heart"></i>
+                    </button>
+                  </div>
+
+                  <div class="food-card-body">
+                    <div class="food-meta-row">
+                      <div class="food-rating">
+                        <i class="fa-solid fa-star"></i>
+                        <span id="card-preview-rating">5.0</span>
+                      </div>
+                      <div class="food-prep-time">
+                        <i class="fa-regular fa-clock"></i>
+                        <span id="card-preview-time">20-25 min</span>
+                      </div>
+                    </div>
+
+                    <h3 class="food-card-title" id="card-preview-title">Your Delicious Dish Name</h3>
+                    <p class="food-card-desc" id="card-preview-desc">A wonderful appetizing description of your dish will appear right here when you type in the form.</p>
+
+                    <div class="food-card-footer">
+                      <div class="food-price-box">
+                        <span class="price-unit">Price</span>
+                        <span class="price-amount" id="card-preview-price">$12.99</span>
+                      </div>
+                      <button class="add-cart-btn" title="Add to cart" aria-label="Add to cart">
+                        <i class="fa-solid fa-plus"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Studio Tab Content: My Uploaded Dishes List -->
+          <div class="studio-tab-pane" id="studio-pane-my-foods" style="display: none;">
+            <div class="my-foods-container">
+              <div class="my-foods-header">
+                <div>
+                  <h3>Your Custom Uploaded Dishes</h3>
+                  <p>Manage, preview, or remove dishes you have uploaded to TastyTrail.</p>
+                </div>
+                <button class="btn btn-primary btn-sm" id="btn-goto-add-tab">
+                  <i class="fa-solid fa-plus"></i> Upload Another Dish
+                </button>
+              </div>
+
+              <!-- Grid of uploaded foods -->
+              <div class="food-grid my-foods-grid" id="my-foods-grid">
+                <!-- Dynamically populated via JS -->
+              </div>
+
+              <!-- Empty State -->
+              <div class="my-foods-empty" id="my-foods-empty" style="display: none;">
+                <div class="empty-icon"><i class="fa-solid fa-plate-wheat"></i></div>
+                <h3>No Uploaded Dishes Yet</h3>
+                <p>You haven't added any custom dishes yet. Upload your first delicious dish now from your computer or phone!</p>
+                <button class="btn btn-primary" id="btn-empty-upload-action">
+                  <i class="fa-solid fa-cloud-arrow-up"></i> Upload Your First Dish
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. About TastyTrail Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual">
+            <div class="about-image-stack">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=80" alt="TastyTrail Restaurant Interior" class="about-img-main">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80" alt="Master Chef Preparing Dish" class="about-img-secondary">
+              <div class="experience-badge">
+                <span class="exp-number">12+</span>
+                <span class="exp-text">Years of Culinary Passion</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <span class="section-badge">Our Story & Passion</span>
+            <h2 class="section-title">We Believe Great Food Brings People Together</h2>
+            <p class="about-lead">
+              Founded with an obsessive devotion to flavor and hospitality, TastyTrail bridges artisanal kitchen craft with lightning-fast neighborhood delivery.
+            </p>
+            <p class="about-text">
+              Every single meal is crafted to order using farm-fresh, non-GMO produce, grass-fed meats, and authentic heritage recipes. From slow-simmered sauces to hand-tossed sourdough pizza bases, we refuse to cut corners on culinary excellence.
+            </p>
+
+            <div class="about-features-list">
+              <div class="about-feat-item">
+                <div class="feat-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="feat-details">
+                  <h4>World-Class Master Chefs</h4>
+                  <p>Award-winning culinary experts dedicated to perfecting every bite.</p>
+                </div>
+              </div>
+              <div class="about-feat-item">
+                <div class="feat-icon"><i class="fa-solid fa-seedling"></i></div>
+                <div class="feat-details">
+                  <h4>Organic & Fresh Daily</h4>
+                  <p>Zero preservatives, premium ingredients sourced every morning.</p>
+                </div>
+              </div>
+              <div class="about-feat-item">
+                <div class="feat-icon"><i class="fa-solid fa-temperature-arrow-up"></i></div>
+                <div class="feat-details">
+                  <h4>Insulated Hot Delivery</h4>
+                  <p>Specialized thermal bags keep your meals fresh, crispy, and piping hot.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-stats-grid">
+              <div class="about-stat">
+                <span class="stat-count" data-target="50">50K+</span>
+                <span class="stat-name">Happy Customers</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-count" data-target="150">150+</span>
+                <span class="stat-name">Gourmet Recipes</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-count" data-target="25">25</span>
+                <span class="stat-name">Min Delivery Avg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Customer Reviews Section (Interactive Slider) -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">Testimonials</span>
+          <h2 class="section-title">What Food Lovers Say About Us</h2>
+          <p class="section-subtitle">Real feedback from passionate foodies across the city</p>
+        </div>
+
+        <div class="reviews-slider-container">
+          <div class="reviews-track" id="reviews-track">
+            <!-- Populated via JavaScript -->
+          </div>
+
+          <!-- Slider Controls -->
+          <div class="slider-controls">
+            <button class="slider-btn prev-btn" id="slider-prev" aria-label="Previous Review">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="slider-dots" id="slider-dots">
+              <!-- Dots generated by JS -->
+            </div>
+            <button class="slider-btn next-btn" id="slider-next" aria-label="Next Review">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Newsletter Subscription Section -->
+    <section class="section newsletter-section">
+      <div class="container">
+        <div class="newsletter-card">
+          <div class="newsletter-glow"></div>
+          <div class="newsletter-content text-center">
+            <div class="newsletter-icon">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <h2 class="newsletter-title">Get Delicious Deals in Your Inbox</h2>
+            <p class="newsletter-subtitle">
+              Subscribe to our VIP newsletter and unlock weekly secret recipes, 40% surprise discounts, and early access to seasonal menus.
+            </p>
+
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+              <div class="newsletter-input-group">
+                <i class="fa-solid fa-envelope input-icon"></i>
+                <input type="email" id="newsletter-email" placeholder="Enter your email address..." required>
+                <button type="submit" class="btn btn-primary btn-subscribe">
+                  <span>Subscribe Now</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+              <p class="newsletter-disclaimer">
+                <i class="fa-solid fa-lock"></i> We respect your privacy. No spam, unsubscribe anytime.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">We’d Love To Hear From You</h2>
+          <p class="section-subtitle">Have questions, feedback, or catering inquiries? Reach out anytime!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Cards -->
+          <div class="contact-info-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="contact-card-info">
+                <h4>Phone Support</h4>
+                <p>Call our 24/7 hotline</p>
+                <a href="tel:03477568876">0347 7568876</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-card-info">
+                <h4>Email Us</h4>
+                <p>We respond within 2 hours</p>
+                <a href="mailto:tastytrail8876@gmail.com">tastytrail8876@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-card-info">
+                <h4>Main Kitchen</h4>
+                <p>124 Gourmet Boulevard, Suite 400</p>
+                <span>Downtown Food District, NY 10001</span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-clock"></i></div>
+              <div class="contact-card-info">
+                <h4>Operating Hours</h4>
+                <p>Monday - Sunday</p>
+                <span>08:00 AM – 11:30 PM EST</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-wrapper">
+            <h3 class="form-title">Send Us a Message</h3>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name">Your Full Name <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="contact-name" placeholder="John Doe" required>
+                  </div>
+                  <small class="error-msg" id="contact-name-err"></small>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Email Address <span class="required">*</span></label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="contact-email" placeholder="john@example.com" required>
+                  </div>
+                  <small class="error-msg" id="contact-email-err"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject</label>
+                <div class="input-with-icon">
+                  <i class="fa-solid fa-tag"></i>
+                  <input type="text" id="contact-subject" placeholder="General Inquiry / Catering / Feedback">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Your Message <span class="required">*</span></label>
+                <div class="input-with-icon textarea-icon">
+                  <i class="fa-solid fa-message"></i>
+                  <textarea id="contact-message" rows="4" placeholder="Tell us how we can help you..." required></textarea>
+                </div>
+                <small class="error-msg" id="contact-msg-err"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="contact-submit-btn">
+                <span>Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. Modern Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-col brand-col">
+          <a href="#home" class="logo footer-logo">
+            <span class="logo-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+            <span class="logo-text">Tasty<span>Trail</span></span>
+          </a>
+          <p class="footer-about-text">
+            Delivering happiness, one gourmet dish at a time. Fresh local ingredients, authentic recipes, and swift eco-friendly delivery.
+          </p>
+          <div class="social-links">
+            <a href="javascript:void(0)" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="javascript:void(0)" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="javascript:void(0)" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="javascript:void(0)" class="social-btn" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="javascript:void(0)" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+            <li><a href="#popular"><i class="fa-solid fa-angle-right"></i> Popular Dishes</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i> Full Menu</a></li>
+            <li><a href="#upload-dish"><i class="fa-solid fa-angle-right"></i> Upload Food</a></li>
+            <li><a href="#offers"><i class="fa-solid fa-angle-right"></i> Special Deals</a></li>
+            <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+            <li><a href="#reviews"><i class="fa-solid fa-angle-right"></i> Customer Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Popular Categories -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Categories</h4>
+          <ul class="footer-links">
+            <li><a href="#menu" data-cat-link="burgers"><i class="fa-solid fa-angle-right"></i> Gourmet Burgers</a></li>
+            <li><a href="#menu" data-cat-link="pizza"><i class="fa-solid fa-angle-right"></i> Handcrafted Pizza</a></li>
+            <li><a href="#menu" data-cat-link="pasta"><i class="fa-solid fa-angle-right"></i> Artisanal Pastas</a></li>
+            <li><a href="#menu" data-cat-link="chicken"><i class="fa-solid fa-angle-right"></i> Crispy Chicken</a></li>
+            <li><a href="#menu" data-cat-link="desserts"><i class="fa-solid fa-angle-right"></i> Decadent Desserts</a></li>
+            <li><a href="#menu" data-cat-link="drinks"><i class="fa-solid fa-angle-right"></i> Fresh Beverages</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Kitchen & Support</h4>
+          <div class="footer-contact-info">
+            <p><i class="fa-solid fa-location-dot"></i> 124 Gourmet Blvd, Downtown NY</p>
+            <p><i class="fa-solid fa-phone"></i> 0347 7568876</p>
+            <p><i class="fa-solid fa-envelope"></i> tastytrail8876@gmail.com</p>
+            <p><i class="fa-solid fa-clock"></i> 8:00 AM - 11:30 PM (Daily)</p>
+          </div>
+          <div class="payment-badges">
+            <i class="fa-brands fa-cc-visa" title="Visa"></i>
+            <i class="fa-brands fa-cc-mastercard" title="MasterCard"></i>
+            <i class="fa-brands fa-cc-apple-pay" title="Apple Pay"></i>
+            <i class="fa-brands fa-google-pay" title="Google Pay"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="current-year">2026</span> <strong>TastyTrail</strong>. All Rights Reserved. Handcrafted with passion for foodies worldwide.
+        </p>
+        <div class="footer-bottom-links">
+          <a href="javascript:void(0)">Privacy Policy</a>
+          <span>•</span>
+          <a href="javascript:void(0)">Terms of Service</a>
+          <span>•</span>
+          <a href="javascript:void(0)">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================== -->
+  <!-- MODALS, DRAWERS & OVERLAYS                     -->
+  <!-- ============================================== -->
+
+  <!-- Backdrop Overlay for Modals and Drawers -->
+  <div class="backdrop-overlay" id="backdrop-overlay"></div>
+
+  <!-- 5. Food Details Modal -->
+  <div class="modal food-details-modal" id="food-details-modal" role="dialog" aria-modal="true" aria-labelledby="modal-food-title">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="food-modal-close" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-body food-modal-body">
+        <div class="food-modal-media">
+          <img src="" alt="Food preview" id="modal-food-img" class="modal-food-img">
+          <div class="modal-category-tag" id="modal-food-category">Category</div>
+          <button class="modal-fav-btn" id="modal-food-fav-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+        </div>
+
+        <div class="food-modal-details">
+          <div class="food-modal-header">
+            <h3 class="food-modal-title" id="modal-food-title">Food Name</h3>
+            <div class="food-modal-rating" id="modal-food-rating">
+              <span class="stars"><i class="fa-solid fa-star"></i> 4.8</span>
+              <span class="reviews-count">(145 reviews)</span>
+            </div>
+          </div>
+
+          <p class="food-modal-desc" id="modal-food-desc">Detailed food description goes here.</p>
+
+          <!-- Nutrition & Highlights Badges -->
+          <div class="modal-features-row">
+            <div class="modal-feat-badge">
+              <i class="fa-solid fa-fire"></i>
+              <span id="modal-food-cal">450 kcal</span>
+            </div>
+            <div class="modal-feat-badge">
+              <i class="fa-solid fa-stopwatch"></i>
+              <span id="modal-food-time">20-25 mins</span>
+            </div>
+            <div class="modal-feat-badge">
+              <i class="fa-solid fa-utensils"></i>
+              <span id="modal-food-servings">1 Serving</span>
+            </div>
+          </div>
+
+          <!-- Ingredients List -->
+          <div class="modal-ingredients-section">
+            <h4>Key Ingredients:</h4>
+            <div class="ingredients-tags" id="modal-food-ingredients">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- Price & Add To Cart Footer -->
+          <div class="food-modal-footer">
+            <div class="modal-price-box">
+              <span class="price-label">Price</span>
+              <span class="price-val" id="modal-food-price">$0.00</span>
+            </div>
+
+            <div class="modal-actions-right">
+              <div class="quantity-picker">
+                <button class="qty-btn" id="modal-qty-minus"><i class="fa-solid fa-minus"></i></button>
+                <span class="qty-display" id="modal-qty-value">1</span>
+                <button class="qty-btn" id="modal-qty-plus"><i class="fa-solid fa-plus"></i></button>
+              </div>
+
+              <button class="btn btn-primary modal-add-cart-btn" id="modal-add-to-cart-btn">
+                <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Shopping Cart Slide-in Drawer -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <div class="cart-title-wrap">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <h3>Your Cart</h3>
+        <span class="cart-items-badge" id="cart-drawer-count">0 items</span>
+      </div>
+      <button class="close-cart-btn" id="close-cart-btn" aria-label="Close cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Free Delivery Progress Bar -->
+    <div class="free-delivery-tracker">
+      <div class="delivery-track-text">
+        <span id="delivery-progress-msg">Add $15.00 more for <strong>FREE Delivery!</strong></span>
+      </div>
+      <div class="delivery-progress-bar">
+        <div class="progress-fill" id="delivery-progress-fill" style="width: 40%;"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Scroll Area -->
+    <div class="cart-items-container" id="cart-items-container">
+      <!-- Populated via JavaScript -->
+    </div>
+
+    <!-- Cart Footer & Checkout Summary -->
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-promo-form">
+        <input type="text" id="cart-coupon-input" placeholder="Promo code (try TASTY30)">
+        <button class="btn btn-secondary btn-sm" id="apply-coupon-btn">Apply</button>
+      </div>
+      <div class="promo-feedback" id="coupon-feedback"></div>
+
+      <div class="cart-summary-calculations">
+        <div class="calc-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="calc-row discount-row" id="cart-discount-row" style="display: none;">
+          <span>Discount (30%)</span>
+          <span class="text-success" id="cart-discount">-$0.00</span>
+        </div>
+        <div class="calc-row">
+          <span>Estimated Delivery</span>
+          <span id="cart-delivery-fee">$3.99</span>
+        </div>
+        <div class="calc-row">
+          <span>Tax (8%)</span>
+          <span id="cart-tax">$0.00</span>
+        </div>
+        <div class="calc-divider"></div>
+        <div class="calc-row total-row">
+          <span>Total</span>
+          <span class="final-total" id="cart-grand-total">$0.00</span>
+        </div>
+      </div>
+
+      <div class="cart-actions-row">
+        <button class="btn btn-outline btn-clear" id="clear-cart-btn">
+          <i class="fa-solid fa-trash-can"></i> Clear
+        </button>
+        <button class="btn btn-primary btn-checkout" id="proceed-checkout-btn">
+          <span>Checkout</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Favorites / Wishlist Drawer -->
+  <aside class="favorites-drawer" id="favorites-drawer" aria-label="Favorites List">
+    <div class="cart-header">
+      <div class="cart-title-wrap">
+        <i class="fa-solid fa-heart text-primary"></i>
+        <h3>Favorite Dishes</h3>
+        <span class="cart-items-badge" id="fav-drawer-count">0 items</span>
+      </div>
+      <button class="close-cart-btn" id="close-fav-btn" aria-label="Close favorites">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="cart-items-container" id="favorites-items-container">
+      <!-- Populated by JS -->
+    </div>
+  </aside>
+
+  <!-- 7. Checkout Modal -->
+  <div class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+    <div class="modal-dialog checkout-dialog">
+      <button class="modal-close-btn" id="checkout-modal-close" aria-label="Close checkout">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="checkout-modal-body">
+        <div class="checkout-header">
+          <h2 id="checkout-modal-title"><i class="fa-solid fa-bag-shopping"></i> Complete Your Order</h2>
+          <p>Please enter your delivery and payment details to finalize your order.</p>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- Left: Checkout Form -->
+          <form class="checkout-form" id="checkout-form" novalidate>
+            <!-- Step 1: Customer Information -->
+            <div class="checkout-section">
+              <h4 class="checkout-step-title"><i class="fa-solid fa-user"></i> 1. Contact Information</h4>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="checkout-name">Full Name <span class="required">*</span></label>
+                  <input type="text" id="checkout-name" placeholder="John Doe" required>
+                  <small class="error-msg" id="chk-name-err"></small>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="checkout-phone" placeholder="+1 (555) 000-0000" required>
+                  <small class="error-msg" id="chk-phone-err"></small>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="checkout-email">Email Address <span class="required">*</span></label>
+                <input type="email" id="checkout-email" placeholder="john@example.com" required>
+                <small class="error-msg" id="chk-email-err"></small>
+              </div>
+            </div>
+
+            <!-- Step 2: Delivery Details -->
+            <div class="checkout-section">
+              <h4 class="checkout-step-title"><i class="fa-solid fa-map-location-dot"></i> 2. Delivery Address</h4>
+              <div class="form-group">
+                <label for="checkout-address">Street Address <span class="required">*</span></label>
+                <input type="text" id="checkout-address" placeholder="123 Delicious Lane, Apt 4B" required>
+                <small class="error-msg" id="chk-addr-err"></small>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="checkout-city">City <span class="required">*</span></label>
+                  <input type="text" id="checkout-city" placeholder="New York" required>
+                  <small class="error-msg" id="chk-city-err"></small>
+                </div>
+                <div class="form-group">
+                  <label for="checkout-zip">Zip Code <span class="required">*</span></label>
+                  <input type="text" id="checkout-zip" placeholder="10001" required>
+                  <small class="error-msg" id="chk-zip-err"></small>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="checkout-notes">Delivery Instructions (Optional)</label>
+                <textarea id="checkout-notes" rows="2" placeholder="e.g. Leave at front door, ring doorbell twice..."></textarea>
+              </div>
+            </div>
+
+            <!-- Step 3: Payment Method UI -->
+            <div class="checkout-section">
+              <h4 class="checkout-step-title"><i class="fa-solid fa-credit-card"></i> 3. Payment Method</h4>
+              <div class="payment-methods-radio">
+                <label class="payment-option selected">
+                  <input type="radio" name="payment-method" value="cod" checked>
+                  <div class="option-card">
+                    <i class="fa-solid fa-money-bill-wave"></i>
+                    <div>
+                      <strong>Cash on Delivery</strong>
+                      <span>Pay in cash or card when food arrives</span>
+                    </div>
+                  </div>
+                </label>
+
+                <label class="payment-option">
+                  <input type="radio" name="payment-method" value="card">
+                  <div class="option-card">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <div>
+                      <strong>Credit / Debit Card</strong>
+                      <span>Safe instant card payment</span>
+                    </div>
+                  </div>
+                </label>
+              </div>
+
+              <!-- Card Fields Mockup (Displayed if Card Selected) -->
+              <div class="card-details-fields" id="card-fields-box" style="display: none;">
+                <div class="form-group">
+                  <label for="card-number">Card Number</label>
+                  <div class="input-with-icon">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <input type="text" id="card-number" placeholder="4532 •••• •••• 8892" maxlength="19">
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="card-exp">Expiry (MM/YY)</label>
+                    <input type="text" id="card-exp" placeholder="08/28" maxlength="5">
+                  </div>
+                  <div class="form-group">
+                    <label for="card-cvv">CVV</label>
+                    <input type="password" id="card-cvv" placeholder="•••" maxlength="4">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg place-order-btn" id="place-order-submit-btn">
+              <i class="fa-solid fa-circle-check"></i> Place Order (<span id="btn-order-total">$0.00</span>)
+            </button>
+          </form>
+
+          <!-- Right: Order Summary Sidebar -->
+          <div class="checkout-summary-box">
+            <h3>Order Summary</h3>
+            <div class="checkout-items-list" id="checkout-items-list">
+              <!-- Rendered via JS -->
+            </div>
+
+            <div class="checkout-calculations">
+              <div class="calc-row">
+                <span>Items Subtotal</span>
+                <span id="chk-subtotal">$0.00</span>
+              </div>
+              <div class="calc-row text-success" id="chk-discount-row" style="display: none;">
+                <span>Discount Applied</span>
+                <span id="chk-discount">-$0.00</span>
+              </div>
+              <div class="calc-row">
+                <span>Delivery Charge</span>
+                <span id="chk-delivery">$3.99</span>
+              </div>
+              <div class="calc-row">
+                <span>Sales Tax (8%)</span>
+                <span id="chk-tax">$0.00</span>
+              </div>
+              <div class="calc-divider"></div>
+              <div class="calc-row total-row">
+                <span>Amount to Pay</span>
+                <span class="final-total" id="chk-grand-total">$0.00</span>
+              </div>
+            </div>
+
+            <div class="safety-guarantee">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>100% Secure Checkout Guarantee. No payment charged in demo mode.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Success Confirmation Modal -->
+  <div class="modal order-success-modal" id="order-success-modal" role="dialog" aria-modal="true">
+    <div class="modal-dialog text-center">
+      <div class="success-animation-icon">
+        <div class="icon-circle">
+          <i class="fa-solid fa-check"></i>
+        </div>
+      </div>
+
+      <h2 class="success-title">Order Placed Successfully!</h2>
+      <p class="success-subtitle">Thank you for dining with <strong>TastyTrail</strong>. Your gourmet meal is now being prepared with love!</p>
+
+      <div class="order-receipt-card">
+        <div class="receipt-row">
+          <span>Order Number:</span>
+          <strong id="receipt-order-id">#TT-89241</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Estimated Delivery:</span>
+          <strong class="text-primary"><i class="fa-solid fa-clock"></i> 25-35 Minutes</strong>
+        </div>
+        <div class="receipt-row">
+          <span>Delivery To:</span>
+          <span id="receipt-customer-address">123 Delicious Lane, NY</span>
+        </div>
+        <div class="receipt-row">
+          <span>Total Paid:</span>
+          <strong id="receipt-total-amount">$0.00</strong>
+        </div>
+      </div>
+
+      <div class="success-modal-actions">
+        <button class="btn btn-primary btn-lg" id="success-done-btn">
+          <i class="fa-solid fa-utensils"></i> Order More Food
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- User Login & Registration Modal -->
+  <div class="modal auth-modal" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-dialog auth-dialog">
+      <button class="modal-close-btn" id="auth-modal-close" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="auth-box">
+        <div class="auth-tabs">
+          <button class="auth-tab active" id="tab-login">Login</button>
+          <button class="auth-tab" id="tab-register">Create Account</button>
+        </div>
+
+        <!-- Login Form -->
+        <form class="auth-form" id="login-form">
+          <h3 id="auth-modal-title">Welcome Back to TastyTrail</h3>
+          <p class="auth-desc">Log in to track orders, earn reward points and redeem coupons.</p>
+
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="login-email" placeholder="name@domain.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="login-password" placeholder="••••••••" required>
+            </div>
+          </div>
+
+          <div class="auth-meta-row">
+            <label class="remember-label">
+              <input type="checkbox" checked> Remember me
+            </label>
+            <a href="javascript:void(0)" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Log In</button>
+
+          <div class="social-login-separator"><span>OR CONTINUE WITH</span></div>
+          <div class="social-auth-btns">
+            <button type="button" class="btn-social google"><i class="fa-brands fa-google"></i> Google</button>
+            <button type="button" class="btn-social facebook"><i class="fa-brands fa-facebook"></i> Facebook</button>
+          </div>
+        </form>
+
+        <!-- Register Form (Hidden by default) -->
+        <form class="auth-form" id="register-form" style="display: none;">
+          <h3>Join TastyTrail Today</h3>
+          <p class="auth-desc">Sign up and get $10 bonus credit + 30% off your first 3 orders!</p>
+
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="reg-name" placeholder="Sarah Miller" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-email">Email Address</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" id="reg-email" placeholder="sarah@domain.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="reg-pass">Create Password</label>
+            <div class="input-with-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="reg-pass" placeholder="At least 6 characters" required>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Create Free Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Back to Top Floating Button -->
+  <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
